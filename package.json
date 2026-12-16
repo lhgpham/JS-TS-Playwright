@@ -1,0 +1,27 @@
+{
+  "name": "js-ts-playwright",
+  "version": "1.0.0",
+  "description": "Prj basic JS TS learning for QC",
+  "main": "index.js",
+  "scripts": {
+    "hello": "node bai1-cai-dat/hello.js",
+    "info": "node bai1-cai-dat/info.js",
+    "hello-env": "node bai1-cai-dat/hello-env.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lhgpham/JS-TS-Playwright.git"
+  },
+  "keywords": [],
+  "author": "helen",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/lhgpham/JS-TS-Playwright/issues"
+  },
+  "homepage": "https://github.com/lhgpham/JS-TS-Playwright#readme",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "playwright": "^1.65.1"
+  }
+}
