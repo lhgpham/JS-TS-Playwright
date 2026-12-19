@@ -1,0 +1,5 @@
+git status: xem file nào đã sửa/add và đang ở nhánh nào
+git pull: kéo code mới nhất về máy 
+git add <file> : chọn file thay đổi
+git commit -m '<message>': lưu mốc, ghi rõ sửa gì
+git push: đẩy nhánh lên git
